@@ -205,7 +205,7 @@ footer{margin-top:22px;color:var(--mute);font-size:13px}
  names.forEach(function(n,i){var b=document.createElement('button');b.setAttribute('aria-label',n);b.title=n;b.onclick=function(){go(i)};dots.appendChild(b);db.push(b)});
  function go(i){var max=document.documentElement.scrollHeight-innerHeight;scrollTo({top:i/(N-1)*max,behavior:reduce?'auto':'smooth'})}
  document.querySelectorAll('[data-go]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();go(+a.dataset.go)})});
- var KEY='PASTE_YOUR_ACCESS_KEY_HERE',st=document.getElementById('st');
+ var KEY='de4b3ab4-a4cf-4e63-972c-eef34e37f0e7',st=document.getElementById('st');
  document.getElementById('f').addEventListener('submit',function(e){
   e.preventDefault();var f=e.target,btn=f.querySelector('button');
   if(KEY.indexOf('PASTE')===0){location.href='mailto:naragoninithin@gmail.com?subject='+encodeURIComponent('Portfolio message from '+f.n.value)+'&body='+encodeURIComponent(f.m.value+'\n\n'+f.n.value+' ('+f.e.value+')');return}
